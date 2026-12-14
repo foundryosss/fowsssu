@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=IsoForge
+GenericName=USB image writer
+Comment=Write ISO and IMG files to USB drives, verified and safe
+Exec=isoforge-gui %f
+Icon=io.github.foundryosss.IsoForge
+Terminal=false
+Categories=Utility;System;
+Keywords=iso;usb;flash;burn;image;bootable;etcher;
+MimeType=application/x-iso9660-image;application/x-raw-disk-image;
+StartupNotify=true

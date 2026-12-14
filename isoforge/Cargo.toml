@@ -1,0 +1,21 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/isoforge-core",
+    "crates/isoforge-cli",
+    "crates/isoforge-gui",
+]
+# The GUI needs GTK 4 development headers, so it is opt-in:
+#   cargo build -p isoforge-gui --release
+default-members = ["crates/isoforge-core", "crates/isoforge-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/foundryosss/fosswin"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

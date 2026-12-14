@@ -1,0 +1,17 @@
+[package]
+name = "isoforge-cli"
+description = "IsoForge command-line tool: write disk images to USB drives safely"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "isoforge"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+isoforge-core = { path = "../isoforge-core" }
+libc = "0.2"
+serde_json = "1"

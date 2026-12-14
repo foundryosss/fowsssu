@@ -1,0 +1,19 @@
+[package]
+name = "isoforge-core"
+description = "IsoForge engine: image decoding, safe drive discovery, verified writing"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+bzip2 = "0.5"
+flate2 = "1"
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+xz2 = "0.1"
+zstd = "0.13"
+
+[dev-dependencies]
+tempfile = "3"

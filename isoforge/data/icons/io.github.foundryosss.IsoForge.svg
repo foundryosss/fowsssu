@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#4C1D95"/>
+    </linearGradient>
+    <linearGradient id="disc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="ember" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <!-- rounded tile -->
+  <rect x="12" y="12" width="232" height="232" rx="56" fill="url(#bg)"/>
+  <!-- disc being written -->
+  <circle cx="128" cy="104" r="58" fill="url(#disc)"/>
+  <circle cx="128" cy="104" r="28" fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="3 6"/>
+  <circle cx="128" cy="104" r="13" fill="#1E1B4B"/>
+  <!-- forge spark -->
+  <path d="M194 34 L204 22 M212 58 L226 54 M180 20 L184 6" stroke="url(#ember)" stroke-width="7" stroke-linecap="round"/>
+  <!-- write arrow -->
+  <path d="M128 176 L128 206" stroke="url(#ember)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M104 190 L128 216 L152 190 Z" fill="url(#ember)" stroke="url(#ember)" stroke-width="6" stroke-linejoin="round"/>
+  <!-- USB stick -->
+  <rect x="82" y="222" width="92" height="20" rx="6" fill="url(#disc)"/>
+  <rect x="112" y="229" width="32" height="6" rx="2" fill="#1E1B4B"/>
+</svg>

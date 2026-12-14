@@ -1,0 +1,19 @@
+[package]
+name = "isoforge-gui"
+description = "IsoForge desktop app (GTK 4)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "isoforge-gui"
+path = "src/main.rs"
+
+[dependencies]
+adw = { package = "libadwaita", version = "0.7", features = ["v1_5"] }
+gtk = { package = "gtk4", version = "0.9", features = ["v4_10"] }
+isoforge-core = { path = "../isoforge-core" }
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
